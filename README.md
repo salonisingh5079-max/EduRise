@@ -1,0 +1,2 @@
+# EduRise
+Student Learning Plateform
