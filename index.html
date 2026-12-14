@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduRise - Learn Better . Grow Faster</title>
+    <!-- SEO META TAGS -->
+<meta name="description" content="EduRise is a student-friendly learning platform offering study notes, CGPA calculator, study timer, quizzes and interview preparation.">
+
+<meta name="keywords" content="EduRise, study notes, CGPA calculator, study timer, student learning, practice quiz">
+
+<meta name="author" content="EduRise">
+
+<meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>EduRise</h1>
+        <p>Learn Better. Grow Faster.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#notes">Notes</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#timer-section">study Timer</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#login">Login</a>
+        <a href="#signup">Sign up</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#about">About Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <button id="themeToggle">🌙Dark Mode</button>
+
+    <main>
+        <h2>Welcome to EduRise!</h2>
+
+        <p>Your learning journey starts here.</p>
+
+        <button>Explore Now</button>
+
+        <section class="features" id="home">
+
+            <h2>Explore Our Features</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>📚study Notes</h3>
+                    <p>Find useful study materials.</p>
+
+                    <button onclick="location.href='#notes'">Explore Notes</button>
+                </div>
+
+                <div class="card">
+                    <h3>📈CGPA Calculator</h3>
+                    <p>Calculate your CGPA easily.</p>
+
+                    <button onclick="location.href='#calculator'">Calculator Now</button>
+                </div>
+
+                <div class="card">
+                    <h3>⏱️Study Timer</h3>
+                    <p>Manage your study time.</p>
+                    <button onclick="location.href='#timer-section'">Start Timer </button>
+                </div>
+                <div class="card"> 
+                    <h3>💼Interview Preparation</h3>
+                    <p>Prepare for your interviews.</p>
+
+                    <button onclick="location.href='#interview'">Start Learning</button>
+                
+            </div>
+        
+        </section>
+
+        <section class="notes" id="notes">
+
+    <h2>Study Notes</h2>
+    <p>Choose your subject and start learning!</p>
+
+    <input type="text" id="notesSearch"
+    placeholder="Search your subject....">
+
+    <button id="clearSearch">Clear search</button>
+
+    <div class="notes-container">
+
+        <div class="note-card">
+            <h3>💻 C Programming</h3>
+            <p>Learn programming basics, variables and loops.</p>
+            <button onclick="location.href='#c-notes'">
+                Read Notes
+            </button>
+        </div>
+
+        <div class="note-card">
+            <h3>🗄️ DBMS</h3>
+            <p>Learn database concepts, SQL and tables.</p>
+            <button onclick="location.href='#dbms-notes'">
+                Read Notes
+            </button>
+        </div>
+
+        <div class="note-card">
+            <h3>🌐 Computer Networks</h3>
+            <p>Learn networking basics and protocols.</p>
+            <button onclick="location.href='#network-notes'">
+                Read Notes
+            </button>
+        </div>
+
+    </div>
+
+    <div id="c-notes" class="note-content">
+
+    <h3>C Programming Notes</h3>
+
+    <p>
+        C is a general-purpose programming language
+        used to develop software and applications.
+    </p>
+
+    <details>
+        <summary>1. What is a Variable?</summary>
+
+        <p>
+            A variable is a named memory location
+            used to store data.
+        </p>
+
+        <h4>Example:</h4>
+
+        <pre>
+int age = 20;
+        </pre>
+    </details>
+
+    <details>
+        <summary>2. What are Data Types?</summary>
+
+        <p>
+            Data types define what kind of value
+            a variable can store.
+        </p>
+
+        <p>Common C data types:</p>
+
+        <ul>
+            <li>int - Integer numbers</li>
+            <li>float - Decimal numbers</li>
+            <li>char - Single characters</li>
+            <li>double - More precise decimal numbers</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary>3. What are Loops?</summary>
+
+        <p>
+            Loops are used to execute a block
+            of code repeatedly.
+        </p>
+
+        <p>Types of loops in C:</p>
+
+        <ul>
+            <li>for loop</li>
+            <li>while loop</li>
+            <li>do-while loop</li>
+        </ul>
+    </details>
+
+</div>
+
+    <div id="dbms-notes" class="note-content">
+
+    <h3>DBMS Study Notes</h3>
+
+    <p>
+        DBMS stands for Database Management System.
+        It is used to store, manage and organize data.
+    </p>
+
+    <details>
+        <summary>1. What is a Database?</summary>
+
+        <p>
+            A database is an organized collection of data
+            that can be easily accessed and managed.
+        </p>
+
+        <h4>Example:</h4>
+        <p>A college student record database.</p>
+    </details>
+
+    <details>
+        <summary>2. What is a Table?</summary>
+
+        <p>
+            A table stores data in rows and columns.
+        </p>
+
+        <h4>Example:</h4>
+
+        <pre>
+Student_ID    Name
+1             Rahul
+2             Priya
+3             Aman
+        </pre>
+    </details>
+
+    <details>
+        <summary>3. What is a Primary Key?</summary>
+
+        <p>
+            A Primary Key uniquely identifies each record
+            in a table.
+        </p>
+
+        <p>Example: Student_ID.</p>
+    </details>
+
+    <details>
+        <summary>4. What is SQL?</summary>
+
+        <p>
+            SQL stands for Structured Query Language.
+            It is used to work with relational databases.
+        </p>
+
+        <h4>Example:</h4>
+
+        <pre>
+SELECT * FROM Students;
+        </pre>
+
+        <p>This query retrieves all records from Students.</p>
+    </details>
+
+</div>
+
+    <div id="network-notes" class="note-content">
+
+    <h3>Computer Networks Study Notes</h3>
+
+    <p>
+        A computer network is a group of connected
+        computers that share information and resources.
+    </p>
+
+    <details>
+        <summary>1. What is LAN?</summary>
+
+        <p>
+            LAN stands for Local Area Network.
+            It connects computers within a small area.
+        </p>
+
+        <h4>Example:</h4>
+        <p>Computers connected in a school computer lab.</p>
+    </details>
+
+    <details>
+        <summary>2. What is WAN?</summary>
+
+        <p>
+            WAN stands for Wide Area Network.
+            It connects computers over large geographical areas.
+        </p>
+
+        <h4>Example:</h4>
+        <p>A network connecting offices in different cities.</p>
+    </details>
+
+    <details>
+        <summary>3. What is the Internet?</summary>
+
+        <p>
+            The Internet is a worldwide network
+            that connects millions of computers and devices.
+        </p>
+
+        <h4>Example:</h4>
+        <p>Using websites, email and online learning platforms.</p>
+    </details>
+
+    <details>
+        <summary>4. What are Network Protocols?</summary>
+
+        <p>
+            Network protocols are rules that allow
+            devices to communicate with each other.
+        </p>
+
+        <h4>Examples:</h4>
+
+        <ul>
+            <li>HTTP - Used for web communication.</li>
+            <li>HTTPS - Secure web communication.</li>
+            <li>FTP - Used for file transfer.</li>
+            <li>TCP/IP - A group of communication protocols.</li>
+        </ul>
+    </details>
+
+</div>
+
+</section>
+
+
+        <section class="interview" id="interview">
+           <h2>Interview Preparation</h2>
+           <p>prepare yourself for your future career!</p>
+           
+           <div class="interview-topics">
+
+    <details class="topic">
+        <summary>1. Self Introduction</summary>
+
+        <p>Learn how to introduce yourself confidently.</p>
+
+        <h4>Example</h4>
+        <p>
+            Hello, my name is Saloni.
+            I am a BCA student.
+            I am interested in web development.
+            I enjoy learning new technologies.
+            Thank you!
+        </p>
+    </details>
+
+    <details class="topic">
+        <summary>2. Common Interview Questions</summary>
+
+        <h4>Q1. Tell me about yourself.</h4>
+        <p>I am a BCA student interested in technology and web development.</p>
+
+        <h4>Q2. What are your strengths?</h4>
+        <p>I am hardworking, willing to learn and responsible.</p>
+
+        <h4>Q3. Why did you choose BCA?</h4>
+        <p>I chose BCA because I am interested in computers and programming.</p>
+    </details>
+
+    <details class="topic">
+        <summary>3. Communication Skills</summary>
+
+        <p>Practice these skills:</p>
+        <p>1. Speak clearly.</p>
+        <p>2. Listen carefully.</p>
+        <p>3. Use simple and correct English.</p>
+    </details>
+
+</div>
+            
+
+            
+
+        </section>
+        <section class="calculator" id="calculator">
+
+    <h2>CGPA Calculator</h2>
+
+    <div class="subject">
+        <h3>Subject 1</h3>
+        <input type="number" id="grade1"
+        placeholder="Grade Point (0-10)" min="0" max="10" step="0.01">
+
+        <input type="number" id="credit1"
+        placeholder="Credits" min="1">
+    </div>
+
+    <div class="subject">
+        <h3>Subject 2</h3>
+        <input type="number" id="grade2"
+        placeholder="Grade Point (0-10)" min="0" max="10" step="0.01">
+
+        <input type="number" id="credit2"
+        placeholder="Credits" min="1">
+    </div>
+
+    <div class="subject">
+        <h3>Subject 3</h3>
+        <input type="number" id="grade3"
+        placeholder="Grade Point (0-10)" min="0" max="10" step="0.01">
+
+        <input type="number" id="credit3"
+        placeholder="Credits" min="1">
+    </div>
+
+    <button type="button" id="calculateBtn">
+        Calculate CGPA
+    </button>
+
+    <h3 id="result">Your CGPA will appear here</h3>
+
+</section>
+<section class="study-timer" id="timer-section">
+
+    <h2>Study Timer</h2>
+
+    <p>Focus on your studies!</p>
+
+    <h1 id="timer">25:00</h1>
+
+    <button id="startBtn">Start</button>
+
+    <button id="pauseBtn">Pause</button>
+
+    <button id="resetBtn">Reset</button>
+
+</section>
+
+<section class="quiz" id="quiz">
+  <h2>Practice Quiz</h2>
+  <p>Test your computer knowledge!</p>
+
+  <div class="quiz-question">
+    <h3>1. HTML ka full form kya hai?</h3>
+    <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+    <label><input type="radio" name="q1" value="b"> High Text Machine Language</label>
+    <label><input type="radio" name="q1" value="c"> Hyper Tool Multi Language</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>2. CSS ka use kisliye hota hai?</h3>
+    <label><input type="radio" name="q2" value="a"> Database</label>
+    <label><input type="radio" name="q2" value="b"> Website Styling</label>
+    <label><input type="radio" name="q2" value="c"> Programming Logic</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>3. JavaScript kis type ki language hai?</h3>
+    <label><input type="radio" name="q3" value="a"> Programming Language</label>
+    <label><input type="radio" name="q3" value="b"> Markup Language</label>
+    <label><input type="radio" name="q3" value="c"> Styling Language</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>4. DBMS ka full form kya hai?</h3>
+    <label><input type="radio" name="q4" value="a"> Data Basic Management System</label>
+    <label><input type="radio" name="q4" value="b"> Database Management System</label>
+    <label><input type="radio" name="q4" value="c"> Digital Base Management System</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>5. Computer ka brain kise kaha jata hai?</h3>
+    <label><input type="radio" name="q5" value="a"> Monitor</label>
+    <label><input type="radio" name="q5" value="b"> Keyboard</label>
+    <label><input type="radio" name="q5" value="c"> CPU</label>
+  </div>
+
+  <button id="submitQuiz">Submit Quiz</button>
+  <button id="restartQuiz">Restart Quiz</button>
+
+  <h3 id="quizResult"></h3>
+</section>
+
+    </main>
+
+<section class="login-section" id="login">
+  <h2>Student Login</h2>
+  <p>Welcome back to EduRise!</p>
+
+  <form id="loginForm">
+    <input type="email" id="loginEmail"
+      placeholder="Enter your email" required>
+
+    <input type="password" id="loginPassword"
+      placeholder="Enter your password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p id="loginMessage"></p>
+</section>
+
+<section class="login-section" id="signup">
+  <h2>Create Your Account</h2>
+  <p>Join EduRise and start learning!</p>
+
+  <form id="signupForm">
+    <input type="text" id="signupName"
+      placeholder="Enter your name" required>
+
+    <input type="email" id="signupEmail"
+      placeholder="Enter your email" required>
+
+    <input type="password" id="signupPassword"
+      placeholder="Create a password" required minlength="8">
+
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <p id="signupMessage"></p>
+</section>
+
+<section class="contact-section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Have any questions? Send us a message!</p>
+
+  <form onsubmit="event.preventDefault(); document.getElementById('contactResponse').innerText='Thank you! Your demo message has been received.'; this.reset();">
+
+    <input type="text" placeholder="Enter your name" required>
+
+    <input type="email" placeholder="Enter your email" required>
+
+    <textarea placeholder="Write your message..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="contactResponse"></p>
+</section>
+
+<!-- ABOUT US SECTION -->
+
+<section class="about-section" id="about">
+
+  <h2>About EduRise</h2>
+
+  <p class="about-tagline">
+    Learn Better. Grow Faster.
+  </p>
+
+  <p>
+    EduRise is a student-friendly learning platform
+    designed to make education simple, accessible
+    and enjoyable.
+  </p>
+
+  <p>
+    Our goal is to help students improve their
+    knowledge, develop new skills and prepare
+    confidently for their future.
+  </p>
+
+  <div class="about-features">
+
+    <div>
+      <h3>📚 Easy Learning</h3>
+      <p>Simple study notes for students.</p>
+    </div>
+
+    <div>
+      <h3>🎯 Skill Development</h3>
+      <p>Practice quizzes and interview preparation.</p>
+    </div>
+
+    <div>
+      <h3>⏰ Better Productivity</h3>
+      <p>Study timer and useful learning tools.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <p>Here are some common questions about EduRise.</p>
+
+  <div class="faq-container">
+
+    <details>
+      <summary>What is EduRise?</summary>
+      <p>EduRise is a student-friendly platform that provides study notes, quizzes and useful learning tools.</p>
+    </details>
+
+    <details>
+      <summary>Is EduRise free to use?</summary>
+      <p>Yes! You can explore the learning features available on this website for free.</p>
+    </details>
+
+    <details>
+      <summary>Can I calculate my CGPA?</summary>
+      <p>Yes! Use our CGPA Calculator to calculate your CGPA based on grades and credits.</p>
+    </details>
+
+    <details>
+      <summary>Can I prepare for interviews?</summary>
+      <p>Yes! Our Interview Preparation section provides useful topics to help you practise.</p>
+    </details>
+
+    <details>
+      <summary>Does the Study Timer work automatically?</summary>
+      <p>Yes! Start the timer to begin a 25-minute study session.</p>
+    </details>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h2>EduRise</h2>
+      <p>Learn Better. Grow Faster.</p>
+      <p>Your journey towards better learning starts here.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#notes">Study Notes</a>
+      <a href="#calculator">CGPA Calculator</a>
+      <a href="#quiz">Practice Quiz</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>More Links</h3>
+      <a href="#interview">Interview Preparation</a>
+      <a href="#timer-section">Study Timer</a>
+      <a href="#login">Login</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 EduRise. All Rights Reserved.</p>
+    <p>Made for Students ❤️</p>
+  </div>
+</footer>
+
+<button id="backToTop" title="Go to Top">⬆️ Back to Top</button>
+<script src="script.js"></script>
+</body>
+</html>
+   
