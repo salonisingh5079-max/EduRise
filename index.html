@@ -474,10 +474,16 @@ SELECT * FROM Students;
       placeholder="Enter your email" required>
 
     <input type="password" id="loginPassword"
-      placeholder="Enter your password" required>
+      placeholder="Enter your password"
+      autocomplete="current-password"
+       required>
 
     <button type="submit">Login</button>
   </form>
+
+  <button type="button" id="googleLoginBtn">
+    Continue with Google
+</button>
 
   <p id="loginMessage"></p>
 </section>
@@ -494,7 +500,9 @@ SELECT * FROM Students;
       placeholder="Enter your email" required>
 
     <input type="password" id="signupPassword"
-      placeholder="Create a password" required minlength="8">
+      placeholder="Create a password"
+      autocomplete="new-password"
+       required minlength="8">
 
     <button type="submit">Sign Up</button>
   </form>
@@ -632,6 +640,8 @@ SELECT * FROM Students;
 
 <button id="backToTop" title="Go to Top">⬆️ Back to Top</button>
 <script src="script.js"></script>
+<script type="module" src="firebase_auth.js"></script>
 </body>
 </html>
    
+

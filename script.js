@@ -198,65 +198,6 @@ if (restartQuiz) {
   });
 }
 
-
-// ==============================
-// SIGNUP FORM VALIDATION
-// ==============================
-
-const signupForm = document.getElementById("signupForm");
-
-if (signupForm) {
-  signupForm.addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    let name = document.getElementById("signupName").value.trim();
-    let email = document.getElementById("signupEmail").value.trim();
-    let password = document.getElementById("signupPassword").value;
-
-    let message = document.getElementById("signupMessage");
-
-    if (!name || !email || !password) {
-      message.innerText = "Please fill all fields!";
-      return;
-    }
-
-    if (password.length < 8) {
-      message.innerText = "Password must contain at least 8 characters!";
-      return;
-    }
-
-    message.innerText =
-      "Signup form completed! Secure account connection is still required.";
-  });
-}
-
-
-// ==============================
-// LOGIN FORM VALIDATION
-// ==============================
-
-const loginForm = document.getElementById("loginForm");
-
-if (loginForm) {
-  loginForm.addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    let email = document.getElementById("loginEmail").value.trim();
-    let password = document.getElementById("loginPassword").value;
-
-    let message = document.getElementById("loginMessage");
-
-    if (!email || !password) {
-      message.innerText = "Please enter email and password!";
-      return;
-    }
-
-    message.innerText =
-      "Login form submitted! Real account verification is not connected yet.";
-  });
-}
-
-
 // ==============================
 // BACK TO TOP BUTTON
 // ==============================
